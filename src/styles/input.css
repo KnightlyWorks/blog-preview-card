@@ -1,0 +1,48 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Figtree:ital,wght@0,300..900;1,300..900&display=swap');
+@import "tailwindcss";
+
+
+@theme {
+    --color-gray-950: #111111;
+    --color-white: #ffffff;
+    --color-yellow: #f4d04e;
+    --color-gray-500: #6b6b6b;
+    --spacing-50: 0.25rem;
+    --spacing-100: 0.5rem;
+    --spacing-150: 0.75rem;
+    --spacing-200: 1.5rem;
+
+    --font-size-text-preset-1: 1.5rem;
+    --font-size-text-preset-2: 1rem;
+    --font-size-text-preset-3: 0.875rem;
+
+}
+
+@custom-variant hocus (&:hover, &:focus);
+
+@layer base {
+    body {
+        font-family: "Figtree", sans-serif;
+        @apply bg-[var(--color-yellow)];
+    }
+}
+
+@layer components {
+    .text-preset-1 {
+        @apply font-extrabold leading-[1.5] text-[var(--font-size-text-preset-1)];
+    }
+
+    .text-preset-2 {
+        @apply font-medium leading-[1.5] text-[var(--font-size-text-preset-2)];
+    }
+
+    .text-preset-3 {
+        @apply font-medium leading-[1.5] text-[var(--font-size-text-preset-3)];
+    }
+
+    .text-preset-3-bold {
+        @apply font-extrabold leading-[1.5] text-[var(--font-size-text-preset-3)];
+    }
+}
+
